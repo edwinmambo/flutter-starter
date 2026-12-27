@@ -2,6 +2,14 @@
 
 A modern, **offline-first Flutter starter template** designed as the mobile sibling to [`angular-starter`](https://github.com/edwinmambo/angular-starter) and [`nestjs-starter`](https://github.com/edwinmambo/nestjs-starter). Built with **Riverpod 3 (codegen)**, **GoRouter**, **Dio + HTTP caching**, **Drift SQLite**, **Secure Storage**, **CachedNetworkImage**, **Freezed**, **Material 3**, **`very_good_analysis`**, **`mocktail`**, **GitHub Actions CI**, and **AI context (`AGENTS.md` + Dart MCP)**.
 
+## Companion Starters
+
+| Role | Repository | Stack |
+| :--- | :--- | :--- |
+| **Web Frontend** | [`edwinmambo/angular-starter`](https://github.com/edwinmambo/angular-starter) | Angular 22, Signals/Zoneless, Vitest, Yarn 4, SCSS, Stylelint, ESLint, Prettier, AI/MCP |
+| **Backend API** | [`edwinmambo/nestjs-starter`](https://github.com/edwinmambo/nestjs-starter) | NestJS 12, Prisma 7, Zod, Swagger (`/docs`), Vitest + SWC, Yarn 4, Docker, CI |
+| **Mobile App** *(this repo)* | [`edwinmambo/flutter-starter`](https://github.com/edwinmambo/flutter-starter) | Flutter 3.50, `material_ui`, Riverpod 3, GoRouter, Dio + cache, Drift SQLite, Dart MCP |
+
 ---
 
 ## 1. Overview & Philosophy
