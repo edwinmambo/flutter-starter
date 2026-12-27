@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_starter/app/router/app_router.dart';
 import 'package:flutter_starter/app/theme/app_theme.dart';
 import 'package:flutter_starter/core/storage/prefs_provider.dart';
 import 'package:flutter_starter/features/settings/presentation/theme_controller.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<void> main() async {

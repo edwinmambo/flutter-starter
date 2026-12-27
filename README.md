@@ -17,7 +17,7 @@ A modern, **offline-first Flutter starter template** designed as the mobile sibl
 
 | Layer | Package(s) |
 | :--- | :--- |
-| **SDK** | Flutter `3.47.x` · Dart `3.13.x` |
+| **SDK** | Flutter `3.50.x` · Dart `3.14.x` |
 | **State & DI** | `flutter_riverpod`, `riverpod_annotation`, `riverpod_generator` |
 | **Routing** | `go_router` |
 | **Networking & Cache** | `dio`, `dio_cache_interceptor` |

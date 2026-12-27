@@ -5,7 +5,7 @@ Keep tool-specific rule files (`.gemini/GEMINI.md`, `.claude/CLAUDE.md`, `.githu
 
 ## Stack & Versions
 
-- **Flutter / Dart:** Flutter `3.47.x` / Dart `3.13.x`
+- **Flutter / Dart:** Flutter `3.50.x` / Dart `3.14.x`
 - **State Management & DI:** **Riverpod 3.x** (`flutter_riverpod`, `riverpod_annotation`, `riverpod_generator`)
 - **Routing:** **`go_router`** (declarative, deep-link ready, reactive Riverpod redirects)
 - **Networking & Cache:** **`dio`** + **`dio_cache_interceptor`**

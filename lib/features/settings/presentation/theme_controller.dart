@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_starter/core/storage/prefs_provider.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 part 'theme_controller.g.dart';
